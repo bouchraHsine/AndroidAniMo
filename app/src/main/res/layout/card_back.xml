@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="400dp"
+    android:padding="20dp"
+    android:background="@drawable/rounded_orange_card"
+
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="225dp"
+        android:layout_height="318dp"
+        android:gravity="center"
+
+        android:text="Vous devez être majeur et vous inscrire dans une démarche d'adoption responsable. Une participation financière vous sera demandée selon l'espèce et la situation de l’animal."
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <ImageView
+
+        android:layout_width="72dp"
+        android:layout_height="59dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="Valider"
+        android:src="@drawable/badgecheck" />
+</FrameLayout>

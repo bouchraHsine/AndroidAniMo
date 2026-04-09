@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    >
+    <!-- FOND DIVISÉ EN DEUX -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Moitié haute blanche -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#FFFFFF" />
+
+        <!-- Moitié basse rose pâle -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#F9E8DD" />
+    </LinearLayout>
+    <!-- HEADER -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#FFF"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/menu_iconr"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="Logo"
+            android:src="@drawable/menuburger" />
+
+        <Space android:layout_width="8dp" android:layout_height="match_parent"/>
+
+        <TextView
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#000" />
+
+        <!-- Icônes du header -->
+        <ImageView
+            android:id="@+id/profile_icon" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/us" />
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/marker" />
+        <ImageView
+            android:id="@+id/recherche"
+            android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/recherche" />
+        <ImageView
+            android:id="@+id/logout_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/power"
+        android:layout_marginStart="16dp"
+        android:contentDescription="Déconnexion"/>
+    </LinearLayout>
+
+    <!-- CATÉGORIES -->
+    <LinearLayout
+        android:id="@+id/categories_section"
+        android:layout_below="@id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:background="#FFFFFF">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nos catégories"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#000"
+            android:padding="8dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:paddingBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp"
+                android:gravity="center_vertical">
+
+                <!-- Catégorie 1 -->
+                <ImageView
+                    android:id="@+id/category_dog"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/dodo" />
+
+                <!-- Catégorie 2 -->
+                <ImageView
+                    android:id="@+id/category_cat"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ccc" />
+
+                <!-- Catégorie 3 -->
+                <ImageView
+                    android:id="@+id/category_bird"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/oiss" />
+
+                <!-- Catégorie 4 -->
+                <ImageView
+                    android:id="@+id/category_rabbit"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/bunny" />
+                <ImageView
+                    android:id="@+id/category_hamster"
+
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/circle_background"
+                    android:clipToOutline="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/hamm" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+    <!-- CARTE CENTRALE -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:layout_below="@id/categories_section"
+        android:layout_marginTop="40dp"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:paddingHorizontal="60dp">
+
+            <!-- Première carte -->
+            <FrameLayout
+                android:id="@+id/card1_container"
+                android:layout_width="260dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="40dp"/>
+
+            <!-- Deuxième carte -->
+            <FrameLayout
+                android:id="@+id/card2_container"
+                android:layout_width="260dp"
+                android:layout_height="match_parent"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- PAGINATION -->
+    <LinearLayout
+        android:id="@+id/pagination"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/angledoubleleft" />
+        <View android:layout_width="64dp" android:layout_height="2dp" android:background="#AAA" android:layout_margin="8dp"/>
+        <View android:layout_width="64dp" android:layout_height="2dp" android:background="#444" android:layout_margin="8dp"/>
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/angledoubleright" />
+    </LinearLayout>
+</RelativeLayout>

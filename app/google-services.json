@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "850189546887",
+    "project_id": "fir-app-d7359",
+    "storage_bucket": "fir-app-d7359.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850189546887:android:7e982eba90f4f3c1f64f22",
+        "android_client_info": {
+          "package_name": "com.example.animo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "850189546887-8vjbc6qsbotki2pea65b6r3oj1o6b1eu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.animo",
+            "certificate_hash": "be5c191af538fd6f1be5d68957cbdb3dc4778780"
+          }
+        },
+        {
+          "client_id": "850189546887-6k9t2um9kivea2s8q8bmj413fd2rfdcj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoyuR7w0-0lJgKAVBtX5Rc4y0KgXLlgHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "850189546887-6k9t2um9kivea2s8q8bmj413fd2rfdcj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="6dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- En-tête avec nom -->
+        <TextView
+            android:id="@+id/nom_annonce"             android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom de l'animal"
+            android:textColor="#5D4037"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+        <!-- Espèce et genre -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:id="@+id/espece_annonce"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Espèce"
+                android:textSize="18sp"
+                android:textColor="#5D4037"/>  <!-- Marron foncé -->
+
+            <TextView
+                android:id="@+id/textViewGender"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="(Genre)"
+                android:textSize="18sp"
+                android:textColor="#5D4037"
+            android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <!-- Date de naissance -->
+        <TextView
+            android:id="@+id/textViewBirthDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Né(e) le: date"
+            android:textSize="16sp"
+            android:textColor="#5D4037"
+        android:layout_marginTop="4dp"/>
+
+        <!-- Date de publication -->
+        <TextView
+            android:id="@+id/date_annonce"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Publié le: date"
+            android:textSize="14sp"
+            android:textColor="#8D6E63"
+        android:layout_marginTop="4dp"/>
+
+        <!-- Image de l'animal -->
+        <ImageView
+            android:id="@+id/image_annonce"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginTop="12dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder_image"
+            android:contentDescription="Photo de l'animal"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/textViewDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="16sp"
+            android:textColor="#5D4037" />
+
+        <!-- Incompatibilités -->
+        <TextView
+            android:id="@+id/textViewIncompatibilities"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Incompatibilités: aucune"
+            android:textSize="16sp"
+            android:textColor="#5D4037"
+        android:layout_marginTop="8dp"/>
+
+        <!-- Boutons Modifier/Supprimer -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp"
+            android:gravity="center_horizontal"
+            android:weightSum="2">
+
+            <!-- Bouton Modifier -->
+            <Button
+                android:id="@+id/btn_modifier"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Modifier"
+                android:backgroundTint="#8D6E63"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="8dp"
+            style="@style/Widget.AppCompat.Button.Colored"/>
+
+            <!-- Bouton Supprimer -->
+            <Button
+                android:id="@+id/btn_supprimer"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Supprimer"
+                android:backgroundTint="#5D4037"
+            android:textColor="@android:color/white"
+            style="@style/Widget.AppCompat.Button.Colored"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

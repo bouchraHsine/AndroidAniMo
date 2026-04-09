@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">AniMo</string>
+    <string name="default_web_client_id">850189546887-8vjbc6qsbotki2pea65b6r3oj1o6b1eu.apps.googleusercontent.com</string>
+    <string name="select_espece">Sélectionnez une espèce</string>
+    <string-array name="especes_array">
+        <item>Chat</item>
+        <item>Chien</item>
+        <item>Oiseau</item>
+        <item>Hamster</item>
+        <item>Poisson</item>
+        <item>Lapin</item>
+    </string-array>
+    <string name="favorite">Favori</string>
+    <string name="non_renseigne">Non renseigné</string>
+    <string name="perdu_le">Perdu le</string>
+    <string name="contact">Contact:</string>
+    <string name="aucun_animal_perdu">Aucun animal perdu trouvé</string>
+    <string name="erreur_chargement">Erreur lors du chargement des données</string>
+</resources>

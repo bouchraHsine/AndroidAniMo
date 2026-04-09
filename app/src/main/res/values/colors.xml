@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#77492D</color>  <!-- Couleur principale marron -->
+    <color name="colorPrimaryDark">#5A3922</color>  <!-- Version plus sombre -->
+    <color name="colorAccent">#FFC107</color>  <!-- Couleur d'accent (or) -->
+    <color name="green">#97E725</color>
+    <color name="red">#FF2007</color>
+</resources>
